@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms secgate_gate_reentrancy_blocked
+#print axioms secgate_gate_underpaid_rejected
+#print axioms secgate_gate_zero_owner_rejected
+#print axioms secgate_gate_mint_preserves_cap
+#print axioms secgate_gate_mint_conserves_supply_diff
+end LeanVerify
